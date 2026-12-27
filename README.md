@@ -40,6 +40,10 @@ The pipeline follows these stages:
 
 ### Pipeline Architecture
 
+<p align="center">
+  <img ="rt-MRI Speech Analysis Pipeline.png" >
+</p>
+
 <img width="711" height="413" alt="Screenshot 2026-10-08 at 9 49 25 PM" src="https://github.com/user-attachments/assets/b1d5f472-166a-4682-8eb1-da65acce76f2" />
 
 ## 3. Glottis Localization and ROI Extraction
