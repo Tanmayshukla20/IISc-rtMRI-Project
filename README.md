@@ -41,12 +41,17 @@ The pipeline follows these stages:
 ### Pipeline Architecture
 
 <p align="center">
+  <img src="image.png"
+       alt="rt-MRI Speech Analysis Pipeline"
+       width="850">
+</p>
+
+<p align="center">
   <img src="rt-MRI%20Speech%20Analysis%20Pipeline.png"
        alt="rt-MRI Speech Analysis Pipeline"
        width="850">
 </p>
 
-<img width="711" height="413" alt="Screenshot 2026-10-08 at 9 49 25 PM" src="https://github.com/user-attachments/assets/b1d5f472-166a-4682-8eb1-da65acce76f2" />
 
 ## 3. Glottis Localization and ROI Extraction
 
@@ -58,7 +63,9 @@ Image preprocessing and contour-based operations are used to derive the region a
 
 ## 4. Model Architecture
 
-The core model uses two parallel branches to learn complementary information from the localized glottis region.
+The core model uses two parallel branches to learn complementary information from the localized glottis region:
+
+<img width="711" height="413" alt="Screenshot 2026-10-08 at 9 49 25 PM" src="https://github.com/user-attachments/assets/b1d5f472-166a-4682-8eb1-da65acce76f2" />
 
 ### 4.1 Visual Feature Branch
 
